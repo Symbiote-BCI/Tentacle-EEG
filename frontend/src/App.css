@@ -1,0 +1,6 @@
+/* App.css — intentionally minimal; all styles are inline in App.tsx */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}

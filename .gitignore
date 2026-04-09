@@ -1,0 +1,11 @@
+backend/env
+backend/.env
+frontend/node_modules
+frontend/dist
+backend/build
+backend/dist
+build
+dist
+.DS_Store
+__pycache__
+*.pyc
